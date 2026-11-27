@@ -89,7 +89,7 @@ function PhonePinned() {
   return (
     <div className="mt-10 lg:hidden">
       <div className="sticky top-0 z-10 -mx-4 bg-paper px-4 pb-3 pt-3">
-        <div className="relative h-[42svh] overflow-hidden rounded-[1.75rem] bg-forest shadow-[0_24px_48px_-28px_rgba(15,29,12,0.55)]">
+        <div className="relative h-[42svh] overflow-hidden rounded-[1.75rem] bg-forest shadow-[0_24px_48px_-28px_rgba(20,41,31,0.55)]">
           <Photo active={active} sizes="100vw" />
           <p className="mono absolute bottom-4 left-4 rounded-full bg-paper/90 px-3 py-1.5 text-forest">
             {String(active + 1).padStart(2, "0")} / {String(items.length).padStart(2, "0")} · imagem ilustrativa

@@ -28,10 +28,10 @@ export default function Recognition() {
 
   return (
     <section aria-labelledby="reconhecimento" className="relative overflow-hidden bg-forest py-24 text-paper sm:py-36">
-      <div aria-hidden className="pointer-events-none absolute -left-40 top-20 size-[40rem] rounded-full bg-blossom/10 blur-3xl" />
+      <div aria-hidden className="pointer-events-none absolute -left-40 top-20 size-[40rem] rounded-full bg-sunrise/10 blur-3xl" />
 
       <div className="container-x relative grid items-end gap-6 lg:grid-cols-[auto_1fr_auto] lg:gap-12">
-        <p aria-hidden className="accent select-none text-[clamp(12rem,32vw,30rem)] leading-[0.75] text-blossom">5</p>
+        <p aria-hidden className="accent select-none text-[clamp(12rem,32vw,30rem)] leading-[0.75] text-sunrise">5</p>
         <div className="pb-4 lg:pb-10">
           <p className="mono text-leaf">12º Prêmio Construir Bem · Reconhecimento</p>
           <h2 id="reconhecimento" className="display mt-5 text-[clamp(2.8rem,6.5vw,6.5rem)]">
@@ -88,7 +88,7 @@ export default function Recognition() {
 
                   {/* Open content */}
                   <span className={`absolute inset-x-0 bottom-0 block p-6 transition duration-500 sm:p-8 ${open ? "translate-y-0 opacity-100 delay-300" : "translate-y-6 opacity-0"}`}>
-                    <span className="mono block text-blossom">{a.edition}</span>
+                    <span className="mono block text-sunrise">{a.edition}</span>
                     <span className="display mt-2 block text-[clamp(2.2rem,4vw,4rem)]">{a.name}</span>
                     <span className="mt-3 block max-w-md text-paper/80">{a.text}</span>
                   </span>
@@ -102,10 +102,10 @@ export default function Recognition() {
       <div className="container-x relative mt-20">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <h3 className="display-soft text-3xl sm:text-4xl">
-            Qualidade <span className="accent text-blossom">certificada</span>
+            Qualidade <span className="accent text-sunrise">certificada</span>
           </h3>
           <div className="flex flex-wrap gap-3">
-            <Link href="/premiacoes" className="rounded-full bg-paper px-6 py-3 font-semibold text-forest transition hover:bg-blossom">Ver premiações</Link>
+            <Link href="/premiacoes" className="rounded-full bg-paper px-6 py-3 font-semibold text-forest transition hover:bg-sunrise">Ver premiações</Link>
             <Link href="/certificacoes" className="rounded-full px-6 py-3 font-semibold ring-1 ring-line-inv transition hover:bg-paper hover:text-forest">O que os selos garantem</Link>
           </div>
         </div>

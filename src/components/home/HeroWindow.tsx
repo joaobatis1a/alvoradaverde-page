@@ -98,8 +98,8 @@ export default function HeroWindow() {
         <motion.div style={{ y: captionY, opacity: captionOpacity }} className="absolute inset-x-0 bottom-0 text-paper">
           <div className="container-x grid gap-8 pb-12 lg:grid-cols-[1.4fr_1fr] lg:items-end">
             <div>
-              <p className="mono flex items-center gap-2 text-blossom">
-                <span className="size-2 rounded-full bg-blossom" aria-hidden /> Lançamento em Vila Serena
+              <p className="mono flex items-center gap-2 text-sunrise">
+                <span className="size-2 rounded-full bg-sunrise" aria-hidden /> Lançamento em Vila Serena
               </p>
               <p className="display mt-4 text-[clamp(2.8rem,8vw,7.5rem)]">Acácias Bairro-Parque</p>
             </div>
@@ -108,7 +108,7 @@ export default function HeroWindow() {
                 O primeiro bairro-parque de Vale do Sol: condomínio clube completo, mall integrado e acesso rápido à Avenida Central.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
-                <Link href="/imovel/mirante-das-palmeiras" className="rounded-full bg-paper px-6 py-3.5 font-semibold text-forest transition hover:bg-blossom">
+                <Link href="/imovel/mirante-das-palmeiras" className="rounded-full bg-paper px-6 py-3.5 font-semibold text-forest transition hover:bg-sunrise">
                   Mirante das Palmeiras
                 </Link>
                 <Link href="/imovel/solar-das-acacias" className="rounded-full border border-paper/40 px-6 py-3.5 font-semibold transition hover:bg-paper hover:text-forest">

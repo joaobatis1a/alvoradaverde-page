@@ -36,7 +36,7 @@ export default function TrabalheConoscoPage() {
           className="group flex flex-col justify-between gap-8 rounded-[2.5rem] bg-forest p-8 text-paper transition hover:bg-brand sm:flex-row sm:items-end sm:p-14"
         >
           <span className="display text-[clamp(2.6rem,6vw,6rem)]">
-            Ver vagas <span className="text-blossom">abertas</span>
+            Ver vagas <span className="text-sunrise">abertas</span>
           </span>
           <span className="mono flex items-center gap-2">
             Abre em nova aba <span aria-hidden className="text-2xl transition group-hover:translate-x-1 group-hover:-translate-y-1">↗</span>

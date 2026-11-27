@@ -14,12 +14,12 @@ export default function OuvidoriaPage() {
         <div className="rounded-[2.5rem] bg-forest p-8 text-paper sm:p-12">
           <p className="mono text-leaf">Denúncia</p>
           <h2 className="display mt-5 text-[clamp(2.4rem,4.5vw,4.5rem)]">
-            Sua identidade <span className="text-blossom">é opcional</span>
+            Sua identidade <span className="text-sunrise">é opcional</span>
           </h2>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-paper/75">
             Todas as denúncias são investigadas de forma imparcial e as informações são tratadas com máxima confidencialidade.
           </p>
-          <a href={site.ouvidoriaUrl} target="_blank" rel="noopener noreferrer" className="mt-10 inline-flex items-center gap-2 rounded-full bg-paper px-7 py-4 font-semibold text-forest hover:bg-blossom">
+          <a href={site.ouvidoriaUrl} target="_blank" rel="noopener noreferrer" className="mt-10 inline-flex items-center gap-2 rounded-full bg-paper px-7 py-4 font-semibold text-forest hover:bg-sunrise">
             Abrir formulário <span aria-hidden>↗</span>
           </a>
         </div>

@@ -66,7 +66,7 @@ export default async function PropertyPage({ params }: PageProps<"/imovel/[slug]
             <ul className="mt-10 grid gap-3 sm:grid-cols-2">
               {p.highlights.map((h, i) => (
                 <Reveal as="li" key={h} delay={i * 0.05} className="flex items-start gap-3 rounded-[1.25rem] bg-paper-deep p-5">
-                  <span className="mt-1.5 size-2.5 shrink-0 rounded-full bg-blossom" aria-hidden />
+                  <span className="mt-1.5 size-2.5 shrink-0 rounded-full bg-sunrise" aria-hidden />
                   <span className="font-medium leading-snug">{h}</span>
                 </Reveal>
               ))}
@@ -102,7 +102,7 @@ export default async function PropertyPage({ params }: PageProps<"/imovel/[slug]
             </div>
             {shots.length > 1 && (
               <div className="sticky top-0 z-10 -mx-4 mt-8 bg-paper px-4 py-3 lg:top-28 lg:row-span-2 lg:mx-0 lg:mt-0 lg:self-start lg:p-0">
-                <div className="relative h-[40svh] overflow-hidden rounded-[1.75rem] shadow-[0_24px_48px_-28px_rgba(15,29,12,0.55)] lg:h-[calc(100vh-9rem)] lg:rounded-[2rem] lg:shadow-none">
+                <div className="relative h-[40svh] overflow-hidden rounded-[1.75rem] shadow-[0_24px_48px_-28px_rgba(20,41,31,0.55)] lg:h-[calc(100vh-9rem)] lg:rounded-[2rem] lg:shadow-none">
                   <Reel images={[...(p.gallery ?? shots)].slice(0, 8)} alt={`Áreas do ${p.name}`} sizes="(min-width: 1024px) 45vw, 100vw" shot={2600} progress />
                 </div>
                 <div className="pointer-events-none absolute inset-x-0 top-full h-8 bg-gradient-to-b from-paper to-transparent lg:hidden" aria-hidden />

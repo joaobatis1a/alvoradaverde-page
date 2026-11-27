@@ -54,7 +54,7 @@ export default function Showroom() {
           <div>
             <p className="mono text-leaf">Vitrine · {properties.filter((p) => p.phase !== "portfolio").length} empreendimentos ativos</p>
             <h2 id="vitrine" className="display mt-5 text-[clamp(2.8rem,7vw,7rem)]">
-              Escolha sua <span className="accent text-blossom">próxima</span> vista
+              Escolha sua <span className="accent text-sunrise">próxima</span> vista
             </h2>
           </div>
           <div role="group" aria-label="Filtrar por fase" data-lenis-prevent-horizontal className="-mx-4 flex w-[calc(100%+2rem)] gap-2 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:w-auto sm:flex-wrap sm:px-0">
@@ -135,7 +135,7 @@ export default function Showroom() {
                         {current.videos.some((v) => v.kind === "filme") ? "Assistir filme" : "Ver a obra"}
                       </button>
                     )}
-                    <Link href={`/imovel/${current.slug}`} className={`${current.videos?.[0] ? "" : "ml-auto "}inline-flex items-center gap-2 rounded-full bg-paper px-6 py-3 text-sm font-semibold text-forest transition hover:bg-blossom`}>
+                    <Link href={`/imovel/${current.slug}`} className={`${current.videos?.[0] ? "" : "ml-auto "}inline-flex items-center gap-2 rounded-full bg-paper px-6 py-3 text-sm font-semibold text-forest transition hover:bg-sunrise`}>
                       Conhecer <span aria-hidden>→</span>
                     </Link>
                   </div>
@@ -165,7 +165,7 @@ export default function Showroom() {
                       <motion.span
                         key={`${p.slug}-${index}`}
                         aria-hidden
-                        className="absolute -bottom-px left-0 h-px w-full origin-left bg-blossom"
+                        className="absolute -bottom-px left-0 h-px w-full origin-left bg-sunrise"
                         initial={{ scaleX: 0 }}
                         animate={{ scaleX: 1 }}
                         transition={{ duration: INTERVAL / 1000, ease: "linear" }}
@@ -299,7 +299,7 @@ function PhoneStage({ p }: { p: Property }) {
           </div>
         </motion.div>
         <div className="mt-3 flex gap-2">
-          <Link href={`/imovel/${p.slug}`} className="flex flex-1 items-center justify-center gap-2 rounded-full bg-paper px-6 py-3.5 text-sm font-semibold text-forest active:bg-blossom">
+          <Link href={`/imovel/${p.slug}`} className="flex flex-1 items-center justify-center gap-2 rounded-full bg-paper px-6 py-3.5 text-sm font-semibold text-forest active:bg-sunrise">
             Ver o empreendimento <span aria-hidden>→</span>
           </Link>
           {film && (

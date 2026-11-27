@@ -46,7 +46,7 @@ export default function PrivacidadePage() {
             <p className="mt-4 text-lg leading-relaxed text-paper/80">
               Envie um e-mail ao encarregado de dados informando o dado e o direito que quer exercer. Pediremos uma comprovação de identidade.
             </p>
-            <a className="mt-6 inline-flex rounded-full bg-paper px-6 py-3.5 font-semibold text-forest hover:bg-blossom" href={`mailto:${site.dpoEmail}`}>
+            <a className="mt-6 inline-flex rounded-full bg-paper px-6 py-3.5 font-semibold text-forest hover:bg-sunrise" href={`mailto:${site.dpoEmail}`}>
               {site.dpoEmail}
             </a>
           </section>

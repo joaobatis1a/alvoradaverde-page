@@ -44,7 +44,7 @@ export default function StickyContact({ name, phase, dotClass }: { name: string;
           exit={{ y: 120, opacity: 0 }}
           transition={{ duration: 0.5, ease: [0.2, 0.8, 0.2, 1] }}
         >
-          <div className="flex w-full max-w-2xl items-center gap-3 rounded-full bg-forest/95 py-2 pl-2 pr-2 lg:pl-5 text-paper shadow-[0_20px_50px_-15px_rgba(15,29,12,0.6)] ring-1 ring-white/10 backdrop-blur-xl">
+          <div className="flex w-full max-w-2xl items-center gap-3 rounded-full bg-forest/95 py-2 pl-2 pr-2 lg:pl-5 text-paper shadow-[0_20px_50px_-15px_rgba(20,41,31,0.6)] ring-1 ring-white/10 backdrop-blur-xl">
             <Link href="/empreendimentos" aria-label="Voltar aos empreendimentos" className="grid size-11 shrink-0 place-items-center rounded-full ring-1 ring-white/20 active:bg-white/10 lg:hidden">
               <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                 <path d="M15 5l-7 7 7 7" />
@@ -59,7 +59,7 @@ export default function StickyContact({ name, phase, dotClass }: { name: string;
             <a href={site.phoneHref} className="hidden rounded-full px-4 py-2.5 text-sm font-semibold ring-1 ring-white/25 transition hover:bg-paper hover:text-forest sm:block">
               Ligar
             </a>
-            <a href={wa} target="_blank" rel="noopener noreferrer" className="rounded-full bg-paper px-5 py-3 text-sm font-semibold text-forest transition hover:bg-blossom">
+            <a href={wa} target="_blank" rel="noopener noreferrer" className="rounded-full bg-paper px-5 py-3 text-sm font-semibold text-forest transition hover:bg-sunrise">
               WhatsApp
             </a>
           </div>

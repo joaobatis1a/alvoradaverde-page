@@ -13,7 +13,7 @@ export default function VideoSection({ videos }: { videos: Video[] }) {
           <div>
             <p className="mono text-leaf">Vídeos · {videos.length}</p>
             <h2 id="videos-title" className="display mt-5 text-[clamp(2.8rem,6.5vw,6.5rem)]">
-              Assista <span className="accent text-blossom">de perto</span>
+              Assista <span className="accent text-sunrise">de perto</span>
             </h2>
           </div>
           <a href={site.youtube} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold ring-1 ring-line-inv transition hover:bg-paper hover:text-forest">

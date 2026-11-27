@@ -19,16 +19,16 @@ export default function Footer() {
   return (
     <footer className="px-3 pb-28 pt-16 sm:px-5 lg:pb-5">
       <div className="relative overflow-hidden rounded-[2.5rem] bg-forest text-paper">
-        <div aria-hidden className="pointer-events-none absolute -right-32 -top-32 size-[30rem] rounded-full bg-blossom/15 blur-3xl" />
+        <div aria-hidden className="pointer-events-none absolute -right-32 -top-32 size-[30rem] rounded-full bg-sunrise/15 blur-3xl" />
 
         <div className="container-x relative grid gap-12 pb-12 pt-16 sm:pt-20 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
             <h2 className="display text-[clamp(3rem,8vw,7.5rem)]">
               Vamos achar
-              <br />o seu <span className="accent text-blossom">lugar?</span>
+              <br />o seu <span className="accent text-sunrise">lugar?</span>
             </h2>
             <div className="mt-10 flex flex-wrap gap-3">
-              <a href={site.whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 rounded-full bg-paper px-7 py-4 font-semibold text-forest transition hover:bg-blossom">
+              <a href={site.whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 rounded-full bg-paper px-7 py-4 font-semibold text-forest transition hover:bg-sunrise">
                 <span className="size-2 rounded-full bg-teal" aria-hidden />
                 WhatsApp {site.whatsappLabel}
               </a>
@@ -51,7 +51,7 @@ export default function Footer() {
                 <textPath href="#seal">DESDE 2004 · LITORAL NORTE DE VALE DO SOL ·</textPath>
               </text>
             </svg>
-            <span className="accent absolute inset-0 grid place-items-center text-6xl text-blossom">22+</span>
+            <span className="accent absolute inset-0 grid place-items-center text-6xl text-sunrise">22+</span>
           </div>
         </div>
 

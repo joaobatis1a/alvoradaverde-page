@@ -241,7 +241,7 @@ export const cities = [...new Set(properties.map((p) => p.city).filter(Boolean))
 
 /** Dot colour per phase, shared by every listing. */
 export const phaseDot: Record<Phase, string> = {
-  lancamento: "bg-blossom",
+  lancamento: "bg-sunrise",
   "em-construcao": "bg-teal",
   "pronto-para-morar": "bg-leaf",
   portfolio: "bg-ink-soft",

@@ -76,7 +76,7 @@ export default function Nav() {
         <div
           className={`flex w-full items-center justify-between gap-4 rounded-full transition-all duration-500 ease-[cubic-bezier(.7,0,.2,1)] ${
             compact
-              ? "max-w-[64rem] bg-forest/90 py-1.5 pl-5 pr-1.5 shadow-[0_10px_40px_-12px_rgba(15,29,12,0.55)] ring-1 ring-white/10 backdrop-blur-xl"
+              ? "max-w-[64rem] bg-forest/90 py-1.5 pl-5 pr-1.5 shadow-[0_10px_40px_-12px_rgba(20,41,31,0.55)] ring-1 ring-white/10 backdrop-blur-xl"
               : "max-w-[86rem] bg-transparent py-3 pl-2 pr-0"
           } ${light ? "text-paper" : "text-ink"}`}
         >
@@ -119,7 +119,7 @@ export default function Nav() {
                     )}
                     <span
                       aria-hidden
-                      className={`absolute inset-x-4 bottom-1 h-px origin-left bg-blossom transition-transform duration-500 ${isActive(item.href) ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"}`}
+                      className={`absolute inset-x-4 bottom-1 h-px origin-left bg-sunrise transition-transform duration-500 ${isActive(item.href) ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"}`}
                     />
                   </Link>
                   {item.children && (
@@ -128,7 +128,7 @@ export default function Nav() {
                         dropOpen(item.label) ? "visible translate-y-0 opacity-100" : "invisible translate-y-2 opacity-0"
                       }`}
                     >
-                      <ul className="overflow-hidden rounded-[1.5rem] bg-paper p-2 text-ink shadow-[0_24px_60px_-20px_rgba(15,29,12,0.45)] ring-1 ring-line">
+                      <ul className="overflow-hidden rounded-[1.5rem] bg-paper p-2 text-ink shadow-[0_24px_60px_-20px_rgba(20,41,31,0.45)] ring-1 ring-line">
                         {item.children.map((c) => (
                           <li key={c.href + c.label}>
                             <Link href={c.href} onClick={() => setDrop(null)} className="flex items-center justify-between gap-3 rounded-2xl px-4 py-3 transition hover:bg-paper-deep">
@@ -154,7 +154,7 @@ export default function Nav() {
               target="_blank"
               rel="noopener noreferrer"
               className={`hidden items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition sm:flex ${
-                light ? "bg-paper text-forest hover:bg-blossom" : "bg-forest text-paper hover:bg-brand"
+                light ? "bg-paper text-forest hover:bg-sunrise" : "bg-forest text-paper hover:bg-brand"
               }`}
             >
               <span className="size-1.5 rounded-full bg-teal" aria-hidden />

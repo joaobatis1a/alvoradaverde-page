@@ -52,7 +52,7 @@ export default function CompanyHero() {
               initial={reduce ? false : { opacity: 0, y: 60 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 1, delay: 0.15 * i, ease: [0.2, 0.8, 0.2, 1] }}
-              className={`absolute overflow-hidden rounded-[2rem] shadow-[0_30px_60px_-30px_rgba(15,29,12,0.5)] ${p.className}`}
+              className={`absolute overflow-hidden rounded-[2rem] shadow-[0_30px_60px_-30px_rgba(20,41,31,0.5)] ${p.className}`}
             >
               <Image src={p.src} alt={p.alt} fill priority sizes="(min-width: 1024px) 26vw, 55vw" className="object-cover" />
             </motion.div>

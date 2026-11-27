@@ -39,7 +39,7 @@ export default function EmpresaPage() {
             { node: <CountUp to={800} suffix=" mil m²" />, label: "de área construída" },
           ].map((n, i) => (
             <div key={n.label} className={`px-8 py-12 ${i > 0 ? "border-t border-line-inv sm:border-l sm:border-t-0" : ""} ${i === 2 ? "sm:border-l-0 sm:border-t lg:border-l lg:border-t-0" : ""} ${i === 3 ? "sm:border-t lg:border-t-0" : ""}`}>
-              <dd className="display whitespace-nowrap text-[clamp(2.6rem,4.4vw,4.6rem)] text-blossom">{n.node}</dd>
+              <dd className="display whitespace-nowrap text-[clamp(2.6rem,4.4vw,4.6rem)] text-sunrise">{n.node}</dd>
               <dt className="mono mt-3 text-paper/60">{n.label}</dt>
             </div>
           ))}
@@ -52,7 +52,7 @@ export default function EmpresaPage() {
         <Reveal>
           <blockquote className="mx-auto mt-8 max-w-5xl text-center">
             <p className="display-soft text-[clamp(1.9rem,4.2vw,4rem)] leading-[1.08] text-forest">
-              <span className="accent text-blossom">“</span>Entregar imóveis de qualidade a preços competitivos, <span className="accent text-teal-deep">cuidar das pessoas</span>, inovar e contribuir para o bem-estar das regiões onde atuamos.<span className="accent text-blossom">”</span>
+              <span className="accent text-sunrise">“</span>Entregar imóveis de qualidade a preços competitivos, <span className="accent text-teal-deep">cuidar das pessoas</span>, inovar e contribuir para o bem-estar das regiões onde atuamos.<span className="accent text-sunrise">”</span>
             </p>
           </blockquote>
         </Reveal>
@@ -65,7 +65,7 @@ export default function EmpresaPage() {
             <span key={k} aria-hidden={k > 0 || undefined} className="flex gap-12">
               {values.map((v) => (
                 <span key={v + k} className="display flex items-center gap-12 text-[clamp(2rem,4vw,3.6rem)] text-forest">
-                  {v} <span className="accent text-blossom">✺</span>
+                  {v} <span className="accent text-sunrise">✺</span>
                 </span>
               ))}
             </span>
@@ -117,7 +117,7 @@ export default function EmpresaPage() {
             <Image src="/images/properties/norte-center-shopping-photo.jpg" alt="Norte Center Shopping" fill sizes="(min-width: 1024px) 60vw, 100vw" className="object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-forest via-forest/30 to-transparent" />
             <div className="absolute inset-x-0 bottom-0 p-8">
-              <p className="mono text-blossom">Norte Center Shopping</p>
+              <p className="mono text-sunrise">Norte Center Shopping</p>
               <p className="display mt-2 text-6xl">55 mil m²</p>
               <p className="mt-2 text-paper/75">de área construída em Vila Serena.</p>
             </div>
@@ -136,7 +136,7 @@ export default function EmpresaPage() {
               <p className="mt-2 text-ink-soft">colaboradores no grupo.</p>
             </div>
           </Reveal>
-          <Reveal delay={0.16} className="flex flex-col justify-between rounded-[2rem] bg-blossom/25 p-8 lg:col-span-2">
+          <Reveal delay={0.16} className="flex flex-col justify-between rounded-[2rem] bg-sunrise/25 p-8 lg:col-span-2">
             <p className="mono text-forest">Liderança</p>
             <div>
               <p className="display text-7xl text-forest">

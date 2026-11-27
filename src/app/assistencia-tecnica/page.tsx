@@ -48,7 +48,7 @@ export default function AssistenciaPage() {
               <ul className="mt-6 space-y-3">
                 {s.items.map((it) => (
                   <li key={it} className="flex gap-4 leading-relaxed">
-                    <span className="mt-2.5 size-2 shrink-0 rounded-full bg-blossom" aria-hidden />
+                    <span className="mt-2.5 size-2 shrink-0 rounded-full bg-sunrise" aria-hidden />
                     {it}
                   </li>
                 ))}
