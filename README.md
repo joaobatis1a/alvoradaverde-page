@@ -11,11 +11,15 @@
 
 Redesign de um site de incorporadora, pensado para vender a sensação de morar antes da ficha técnica. A home abre com uma janela em arco que cresce com o scroll, segue para uma vitrine de empreendimentos com palco de fotos, e cada imóvel tem uma página própria com galeria, lazer, planta e contato direto pelo WhatsApp.
 
+🔗 **Demo:** [alvorada-verde.vercel.app](https://alvorada-verde.vercel.app)
+
+![Captura de tela do site Alvorada Verde](docs/img/preview.png)
+
 > Projeto de portfólio. A marca **Alvorada Verde Incorporações**, os empreendimentos, endereços, telefones, e-mails, CNPJ, prêmios, números e textos são **fictícios**. Qualquer semelhança com empresas reais é coincidência. Os créditos das imagens estão mais abaixo.
 
 ## Sobre o projeto
 
-O ponto de partida foi a ideia de "mirante": ver o lugar antes de morar nele. Daí vem a identidade, com verde-mata, cal, azul-mar e um rosa suave de flor, a tipografia condensada de letreiro urbano (Big Shoulders) e o arco como forma recorrente.
+O ponto de partida foi a ideia de "mirante": ver o lugar antes de morar nele. Daí vem a identidade, com creme de manhã, verde-mata profundo, verde-folha, teal de água e um âmbar de nascer do sol, a tipografia condensada de letreiro urbano (Big Shoulders) e o arco como forma recorrente.
 
 O objetivo foi fugir do catálogo de imóveis em grade: cada seção tem um gesto próprio, com movimento que conta algo e não só decora. O mobile foi desenhado à parte para passar a mesma sensação do desktop com gestos de toque.
 
