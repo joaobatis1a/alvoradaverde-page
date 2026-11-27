@@ -51,8 +51,8 @@ Projeto **frontend-only**: não há backend nem banco de dados. Todo o conteúdo
 ## Como rodar localmente
 
 ```bash
-git clone https://github.com/joaobatis1a/realty-showcase.git
-cd realty-showcase
+git clone https://github.com/joaobatis1a/alvorada-verde.git
+cd alvorada-verde
 npm install
 npm run dev
 ```
